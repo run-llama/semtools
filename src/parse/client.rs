@@ -321,14 +321,8 @@ impl ParseClient {
             );
         }
         let expand_key = match parse_kwargs.get("tier") {
-            Some(v) => {
-                if v.as_str() == Some("fast") {
-                    "text"
-                } else {
-                    "markdown"
-                }
-            }
-            None => "markdown",
+            Some(v) if v.as_str() == Some("fast") => "text",
+            _ => "markdown",
         };
         let config_text = serde_json::to_string(&configuration)?;
         form = form.text("configuration", config_text);
