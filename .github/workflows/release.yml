@@ -83,7 +83,7 @@ jobs:
         lookup-only: true
 
     - name: Install protoc
-      uses: taiki-e/install-action@b1bff72f9b577aab3eca17ec2d85fb5926c2c457 # v2.90.19
+      uses: taiki-e/install-action@4fead11d320dd82fe0017341561c0da863a5896b # v2.91.7
       with:
         tool: protoc
 
@@ -142,7 +142,7 @@ jobs:
       uses: dtolnay/rust-toolchain@e3de266d830a87de7ef0d2a8fd0427848d6e58f1 # stable
 
     - name: Install protoc
-      uses: taiki-e/install-action@b1bff72f9b577aab3eca17ec2d85fb5926c2c457 # v2.90.19
+      uses: taiki-e/install-action@4fead11d320dd82fe0017341561c0da863a5896b # v2.91.7
       with:
         tool: protoc
 
